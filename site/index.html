@@ -73,91 +73,98 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
 <header class="site-head">
   <a class="brand" href="index.html"><i></i>Calm Match</a>
-  <nav class="site-nav" aria-label="Main">
-    <a href="index.html">About</a><a href="singalong/">Sing along</a><a href="alphabet/">Alphabet</a><a href="account.html" data-accounts-on hidden>Account</a><a href="support.html">Support</a><a class="cta" href="play.html">Play</a>
-  </nav>
+  <div class="head-right">
+    <div class="lang-switch" role="group" aria-label="Language / Teanga" hidden>
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button><button type="button" data-lang="ga" lang="ga" aria-pressed="false">Gaeilge</button>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" data-t="navAbout">About</a><a href="singalong/" data-t="navSing">Sing along</a><a href="alphabet/" data-t="navAlpha">Alphabet</a><a href="account.html" data-accounts-on hidden data-t="navAccount">Account</a><a href="support.html" data-t="navSupport">Support</a><a class="cta" href="play.html" data-t="navPlay">Play</a>
+    </nav>
+  </div>
 </header>
 
 <main id="main" class="page">
   <section class="hero">
     <div class="hero-text">
-      <p class="eyebrow">Free · No ads · No tracking</p>
-      <h1>Calm learning games, built around what your child loves</h1>
-      <p class="lede">16 gentle games for matching, sorting, words, numbers, letters, patterns and feelings. They look and work the same way every time, with pictures of trains, animals, dinosaurs and more, or your own photos. In English or Irish. Designed with neurodivergent children in mind.</p>
+      <p class="eyebrow" data-t="eyebrow">Free · No ads · No tracking</p>
+      <h1 data-t="h1">Calm learning games, built around what your child loves</h1>
+      <p class="lede" data-t="lede">16 gentle games for matching, sorting, words, numbers, letters, patterns and feelings. They look and work the same way every time, with pictures of trains, animals, dinosaurs and more, or your own photos. In English or Irish. Designed with neurodivergent children in mind.</p>
+      <p class="ga-note" lang="ga" hidden>Tá an Ghaeilge ar an suíomh seo fós á seiceáil ag cainteoir líofa Gaeilge, mar sin d'fhéadfadh roinnt focal athrú.</p>
     </div>
     <div class="hero-demo" aria-hidden="true">
-      <div class="demo-sched"><span class="now">🚂🚂 Match</span><span>then</span><span>🧺 Sort</span><span>then</span><span>🏁 All done</span></div>
+      <div class="demo-sched"><span class="now" data-t="dMatch">🚂🚂 Match</span><span data-t="dThen">then</span><span data-t="dSort">🧺 Sort</span><span data-t="dThen">then</span><span data-t="dDone">🏁 All done</span></div>
       <div class="demo-card">
-        <p class="demo-label">Find this</p>
+        <p class="demo-label" data-t="dFind">Find this</p>
         <div class="demo-target">🚂</div>
         <div class="demo-opts"><span>🚌</span><span class="ok">🚂</span><span>🚁</span></div>
-        <p class="demo-fb">Yes! The train.</p>
+        <p class="demo-fb" data-t="dYes">Yes! The train.</p>
       </div>
     </div>
   </section>
 
-  <nav class="paths" aria-label="Where to start">
-    <a class="path primary" href="play.html"><span class="path-i" aria-hidden="true">▶️</span><b>Play now</b><span>Go straight to the games. No account needed.</span></a>
-    <a class="path" href="play.html?setup=1"><span class="path-i" aria-hidden="true">🧒</span><b>Set up for my child</b><span>Four quick choices: language, nickname, favourite pictures and how it looks and sounds.</span></a>
-    <a class="path" href="#schools"><span class="path-i" aria-hidden="true">🏫</span><b>For schools and classrooms</b><span>One shared tablet for a class, with each child's own settings.</span></a>
+  <nav class="paths" aria-label="Where to start" data-ta="pathsLabel">
+    <a class="path primary" href="play.html"><span class="path-i" aria-hidden="true">▶️</span><b data-t="p1b">Play now</b><span data-t="p1">Go straight to the games. No account needed.</span></a>
+    <a class="path" href="play.html?setup=1"><span class="path-i" aria-hidden="true">🧒</span><b data-t="p2b">Set up for my child</b><span data-t="p2">Four quick choices: language, nickname, favourite pictures and how it looks and sounds.</span></a>
+    <a class="path" href="#schools"><span class="path-i" aria-hidden="true">🏫</span><b data-t="p3b">For schools and classrooms</b><span data-t="p3">One shared tablet for a class, with each child's own settings.</span></a>
   </nav>
 
   <section aria-labelledby="insideH">
-    <h2 id="insideH">What's inside</h2>
+    <h2 id="insideH" data-t="insideH">What's inside</h2>
     <ul class="inside">
-      <li><span aria-hidden="true">🧩</span><div><b>16 games</b><p>Matching, sorting, counting, letters, patterns, feelings and more. Each one gets a little harder or easier on its own.</p></div></li>
-      <li><span aria-hidden="true">🎵</span><div><b><a href="singalong/">Sing along</a></b><p>23 favourite songs with a gentle tune and words that light up as it plays.</p></div></li>
-      <li><span aria-hidden="true">🔤</span><div><b><a href="alphabet/">Alphabet book</a></b><p>Pictures for every letter. Tap one to hear the word, or add your own photos.</p></div></li>
-      <li><span aria-hidden="true">📅</span><div><b><a href="visual-schedules.html">Schedules and timers</a></b><p>Picture schedules, a First/Then board, a visual timer and a token board.</p></div></li>
-      <li><span aria-hidden="true">💬</span><div><b>Talk board and stories</b><p>An "I want" board with 36 core words, <a href="talk-cards.html">talk cards to print</a>, and picture stories for new or hard things.</p></div></li>
-      <li><span aria-hidden="true">🌙</span><div><b>Calm by design</b><p>No timers, scores or losing. A Break button is always there. Sound, motion, contrast and button size can all be changed.</p></div></li>
+      <li><span aria-hidden="true">🧩</span><div data-t="in1"><b>16 games</b><p>Matching, sorting, counting, letters, patterns, feelings and more. Each one gets a little harder or easier on its own.</p></div></li>
+      <li><span aria-hidden="true">🎵</span><div data-t="in2"><b><a href="singalong/">Sing along</a></b><p>23 favourite songs with a gentle tune and words that light up as it plays.</p></div></li>
+      <li><span aria-hidden="true">🔤</span><div data-t="in3"><b><a href="alphabet/">Alphabet book</a></b><p>Pictures for every letter. Tap one to hear the word, or add your own photos.</p></div></li>
+      <li><span aria-hidden="true">📅</span><div data-t="in4"><b><a href="visual-schedules.html">Schedules and timers</a></b><p>Picture schedules, a First/Then board, a visual timer and a token board.</p></div></li>
+      <li><span aria-hidden="true">💬</span><div data-t="in5"><b>Talk board and stories</b><p>An "I want" board with 36 core words, <a href="talk-cards.html">talk cards to print</a>, and picture stories for new or hard things.</p></div></li>
+      <li><span aria-hidden="true">🌙</span><div data-t="in6"><b>Calm by design</b><p>No timers, scores or losing. A Break button is always there. Sound, motion, contrast and button size can all be changed.</p></div></li>
     </ul>
-    <p class="note-line">Every part works in English and in Irish (Gaeilge).</p>
+    <p class="note-line" data-t="noteLine">Every part works in English and in Irish (Gaeilge).</p>
   </section>
 
   <section id="schools" class="box schools" aria-labelledby="schoolsH">
-    <h2 id="schoolsH">For schools and classrooms</h2>
-    <p>Turn on classroom mode in the Grown-ups area, under Children and device. Each child taps their own picture to start, and the tablet goes back to "Who is playing?" when they finish. Every child keeps their own settings and progress, all on that tablet.</p>
-    <p>A printable summary and a spreadsheet of sessions can be shared with parents or a therapist, and a backup file moves a child's set-up between home and school.</p>
-    <p><a href="schools.html">More for schools, autism classes and Gaelscoileanna</a></p>
-    <p style="margin-bottom:0"><a class="btn btn-primary" href="play.html">Open Calm Match</a></p>
+    <h2 id="schoolsH" data-t="schoolsH">For schools and classrooms</h2>
+    <p data-t="sch1">Turn on classroom mode in the Grown-ups area, under Children and device. Each child taps their own picture to start, and the tablet goes back to "Who is playing?" when they finish. Every child keeps their own settings and progress, all on that tablet.</p>
+    <p data-t="sch2">A printable summary and a spreadsheet of sessions can be shared with parents or a therapist, and a backup file moves a child's set-up between home and school.</p>
+    <p data-t="sch3"><a href="schools.html">More for schools, autism classes and Gaelscoileanna</a></p>
+    <p style="margin-bottom:0"><a class="btn btn-primary" href="play.html" data-t="openCM">Open Calm Match</a></p>
   </section>
 
   <section class="prose">
     <details class="more">
-      <summary><h2>How it adapts</h2></summary>
-      <p>Calm Match uses simple, visible rules rather than a black box. You can read every decision in the Grown-ups area.</p>
+      <summary><h2 data-t="adaptH">How it adapts</h2></summary>
+      <p data-t="adapt0">Calm Match uses simple, visible rules rather than a black box. You can read every decision in the Grown-ups area.</p>
       <ul>
-        <li><b>Inside a game:</b> three right answers in a row adds a choice. Two misses on one turn shows a dashed outline on the right answer and takes a choice away.</li>
-        <li><b>Skill map:</b> 42 small skills across 16 games. New skills open as earlier ones are learned, for example Pattern A B before Pattern A A B.</li>
-        <li><b>Errorless start (optional):</b> new skills begin with the right answer highlighted, and the help fades as your child gets them right.</li>
-        <li><b>Session plan:</b> each session starts with the strongest game, practises something that is ready to learn, and ends on something familiar. If a skill was hard last time, it steps back to the one before it.</li>
+        <li data-t="adapt1"><b>Inside a game:</b> three right answers in a row adds a choice. Two misses on one turn shows a dashed outline on the right answer and takes a choice away.</li>
+        <li data-t="adapt2"><b>Skill map:</b> 42 small skills across 16 games. New skills open as earlier ones are learned, for example Pattern A B before Pattern A A B.</li>
+        <li data-t="adapt3"><b>Errorless start (optional):</b> new skills begin with the right answer highlighted, and the help fades as your child gets them right.</li>
+        <li data-t="adapt4"><b>Session plan:</b> each session starts with the strongest game, practises something that is ready to learn, and ends on something familiar. If a skill was hard last time, it steps back to the one before it.</li>
       </ul>
-      <p>Parents see a skill map, a plain-language summary, a history of sessions, and the reason behind each choice the engine makes.</p>
+      <p data-t="adapt5">Parents see a skill map, a plain-language summary, a history of sessions, and the reason behind each choice the engine makes.</p>
     </details>
 
-    <h2>Private by default</h2>
-    <p>Everything works without an account, and then nothing leaves the device. If you make an optional parent account, we store your email plus each child's avatar and settings. Children's names, photos and recordings stay on the device. There is no place to enter a diagnosis, and we never ask for one. <a href="privacy.html">Read the privacy policy</a>.</p>
+    <h2 data-t="privH">Private by default</h2>
+    <p data-t="priv">Everything works without an account, and then nothing leaves the device. If you make an optional parent account, we store your email plus each child's avatar and settings. Children's names, photos and recordings stay on the device. There is no place to enter a diagnosis, and we never ask for one. <a href="privacy.html">Read the privacy policy</a>.</p>
 
-    <h2>What it is not</h2>
-    <p>Calm Match is a set of practice games. It is not a medical device, a diagnostic tool, or a replacement for therapy, teaching or professional advice. It works best with a grown-up nearby.</p>
+    <h2 data-t="notH">What it is not</h2>
+    <p data-t="not">Calm Match is a set of practice games. It is not a medical device, a diagnostic tool, or a replacement for therapy, teaching or professional advice. It works best with a grown-up nearby.</p>
 
     <div class="box" style="margin-top:24px">
-      <h2 style="margin-top:0">Keeping it free</h2>
-      <p>Calm Match has no ads and no paid features. If it helps your family, you can chip in towards hosting costs. It's entirely optional.</p>
-      <p style="margin-bottom:0"><a class="btn btn-ghost" href="support.html">Support the site</a></p>
+      <h2 style="margin-top:0" data-t="freeH">Keeping it free</h2>
+      <p data-t="free">Calm Match has no ads and no paid features. If it helps your family, you can chip in towards hosting costs. It's entirely optional.</p>
+      <p style="margin-bottom:0"><a class="btn btn-ghost" href="support.html" data-t="supportBtn">Support the site</a></p>
     </div>
   </section>
 </main>
 
 <footer class="site-foot">
   <span>© <span id="year">2026</span> <span data-cfg="ownerName">J.P Cunningham</span></span>
-  <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="privacy-kids.html">Privacy for children</a><a href="privacy.html#requests">Data requests</a><a href="cookies.html">Cookies</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a><a href="support.html">Support the site</a><a href="credits.html">Credits</a></nav>
+  <nav aria-label="Legal" data-ta="legalLabel"><a href="privacy.html" data-t="fPriv">Privacy</a><a href="privacy-kids.html" data-t="fKids">Privacy for children</a><a href="privacy.html#requests" data-t="fReq">Data requests</a><a href="cookies.html" data-t="fCookies">Cookies</a><a href="terms.html" data-t="fTerms">Terms</a><a href="accessibility.html" data-t="fAcc">Accessibility</a><a href="support.html" data-t="fSupport">Support the site</a><a href="credits.html" data-t="fCredits">Credits</a></nav>
 </footer>
 <script src="js/config.js"></script>
 <script src="js/common.js"></script>
+<script src="js/home-lang.js"></script>
 </body>
 </html>

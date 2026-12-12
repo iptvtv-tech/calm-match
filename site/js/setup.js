@@ -52,7 +52,7 @@
     },
     run: function (stage, done) {
       var db = CM.store.db(), P = CM.store.P(), addNew = !fresh(P);
-      var d = { lang: addNew ? "en" : P.settings.lang, name: addNew || P.name === "Child 1" ? "" : P.name, avatar: addNew ? AVATARS[1] : P.avatar,
+      var d = { lang: addNew ? ((CM.siteLang && CM.siteLang()) || "en") : P.settings.lang, name: addNew || P.name === "Child 1" ? "" : P.name, avatar: addNew ? AVATARS[1] : P.avatar,
         theme: addNew ? CM.DEFAULTS.theme : P.settings.theme, preset: addNew ? "standard" : CM.presetOf(P.settings) };
       if (d.preset === "custom") d.preset = "standard";
       var step = 0, M = 4;

@@ -7,6 +7,8 @@
 
   CM.safeGet = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   CM.safeSet = function (k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } };
+  // The language picked with the English / Gaeilge switch on the home page, or null.
+  CM.siteLang = function () { var v = CM.safeGet("cm-site-lang"); return v === "ga" || v === "en" ? v : null; };
   CM.esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
 
   // Fill <span data-cfg="ownerName"> etc. Missing values show a highlighted reminder.

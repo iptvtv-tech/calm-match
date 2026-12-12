@@ -104,6 +104,13 @@
     CM.tidySettings(p.settings);
     p.history = p.history || []; p.stickers = (p.stickers || []).slice(-200);
   });
+  // A brand-new device (one untouched "Child 1", setup not done) starts in the language picked on the home page.
+  (function () {
+    var lang = CM.siteLang && CM.siteLang(), ids = Object.keys(DB.profiles), p = DB.profiles[ids[0]];
+    if (!lang || DB.app.setupDone || ids.length !== 1 || p.name !== "Child 1" || (p.history && p.history.length) || (p.stickers && p.stickers.length)) return;
+    p.settings.lang = lang;
+    DB.app.grownLang = lang;
+  })();
 
   var listeners = [];
   CM.store = {
