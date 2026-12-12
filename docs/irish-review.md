@@ -1,6 +1,6 @@
 # Calm Match — Irish (Gaeilge) review sheet
 
-_Made 2026-11-22 by `node tools/irish-review.js`. Everything Irish on the site, beside its English._
+_Made 2026-12-12 by `node tools/irish-review.js`. Everything Irish on the site, beside its English._
 
 **For the checker.** Calm Match is a free site of calm learning games for neurodivergent children (about 3 to 9), used by a child with a parent or teacher. The Irish was written by the site's maker, who is not a fluent speaker, and is read aloud to children, so natural, simple, spoken Irish matters more than literal translation. Short is good: these show on buttons and cards. Please write a correction in the last column, or just mark ✓. Where a word sits in a gap like `{name}` or `{n}`, the site fills it in (a picture name, a number), so please say if the words around the gap need to change with it (for example a number before a noun). If something should simply not be said in Irish the way it is in English, say so.
 
@@ -501,6 +501,18 @@ Where is it? (word, then the sentence said):
 | under — Find the ball under the box | faoin mbosca — Aimsigh an liathróid faoin mbosca |  |
 | next to — Find the ball next to the box | in aice leis an mbosca — Aimsigh an liathróid in aice leis an mbosca |  |
 
+Sort game: colour and shape baskets (site/js/app.js):
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| 🔴 Red | Dearg |  |
+| 🟢 Green | Glas |  |
+| 🔵 Blue | Gorm |  |
+| 🟡 Yellow | Buí |  |
+| ⚪ Circles | Ciorcail |  |
+| ⬜ Squares | Cearnóga |  |
+| 🤍 Hearts | Croíthe |  |
+
 
 ## 5. Steps in order: routines and their steps (site/js/engine.js `CM.SEQUENCES`)
 
@@ -905,6 +917,18 @@ Printed talk cards (site/js/cards.js). Starter cards go next to a picture card (
 | More, please | Tuilleadh, le do thoil |  |
 | All done | Críochnaithe |  |
 | Stop | Stop |  |
+
+The public Talk cards page (site/talk-cards.html) and the free printable PDFs (tools/printables.py):
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| I want | Ba mhaith liom |  |
+| sentence strips | stiallacha abairte |  |
+| I want an apple | Ba mhaith liom úll |  |
+| I like | Is maith liom |  |
+| I like apples | Is maith liom úll |  |
+| PDF title: I want cards (Irish) | Cártaí Ba mhaith liom (Gaeilge) |  |
+| PDF title: Sentence strips (Irish) | Stiallacha abairte (Gaeilge) |  |
 
 
 ## 8. Schedule activities (site/js/i18n.js `CM.ACTIVITIES`)
@@ -1499,4 +1523,271 @@ Emma will say numbers on their own (counting: "a haon, a dó, a trí" — please
 7. **Your name for the credits page**, and the dialect to name there.
 8. **Talk cards (section 7).** A starter card sits next to a picture card, so it works best when the Irish comes before the word, as in "Ba mhaith liom" + "úll". "I need" ("Teastaíonn … uaim") and "I feel" ("Tá mé …") don't do that for every word. Is there a natural way to say "I need" and "I feel" with the word at the end, or are whole-sentence cards better for these? Also: "I feel sad" is "Tá mé brónach" so it isn't mixed up with "Tá brón orm" (sorry). Is that right?
 
-_1184 items in this sheet._
+Questions about the corrections you sent on 17 November (section 17). We have not changed anything yet, so these are only to be sure each change is meant:
+
+9. **Your 17 November corrections: which spelling to follow.** Several corrections use spoken or local forms rather than the Official Standard (An Caighdeán) the site uses now: "inniú" (standard "inniu"), "lé" (standard "le"), "a thógaint" (standard "a thógáil"), "ar an dtalamh" (standard "ar an talamh"). Should the whole site follow your way of speaking, or the standard?
+10. **"lead"** in "Is féidir lead Sos…": is that a typo for "leat"?
+11. **"Sos a thógaint"** means "take a break". The line tells the child to tap the button labelled "Sos" (Break). Did you mean "take a break", or should it stay "press Sos" (Sos a bhrú)?
+12. **"an uachtar reoite"**: the standard has "an t-uachtar". Was dropping the t- meant?
+13. **"cairt" for car**: is that the word young children would know? "cairt" can also mean "cart". If it changes, the Alphabet book's C list and the schedule activity "Carr" (section 8) change with it.
+14. **"casóidh" for coat**: did you mean "casóg" (jacket), or something else?
+15. **"réalt" for star**: both forms exist. Switching also changes the Alphabet book and, later, the Irish recordings. Which do you prefer?
+16. **"Inniú, {name}" and "Cluichí inniú: {n}"**: we think only the word "inniu" changes and the ", {name}" and ": {n}" stay. Is that right?
+
+
+## 14. Home page (site/js/home-lang.js, site/index.html)
+
+New in December: the home page has an English / Gaeilge switch. Read by parents and teachers, not spoken. Tags like <b> and links are left out here.
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Calm Match: calm learning games for neurodivergent children | Calm Match: cluichí foghlama ciúine do pháistí néaréagsúla |  |
+| Skip to content | Léim go dtí an t-ábhar |  |
+| About | Eolas |  |
+| Sing along | Amhráin |  |
+| Alphabet | Aibítir |  |
+| Account | Cuntas |  |
+| Support | Tacaigh |  |
+| Play | Imir |  |
+| Free · No ads · No tracking | Saor in aisce · Gan fógraí · Gan rianú |  |
+| Calm learning games, built around what your child loves | Cluichí foghlama ciúine, bunaithe ar na rudaí is breá le do pháiste |  |
+| 16 gentle games for matching, sorting, words, numbers, letters, patterns and feelings. They look and work the same way every time, with pictures of trains, animals, dinosaurs and more, or your own photos. In English or Irish. Designed with neurodivergent children in mind. | 16 chluiche shéimhe le haghaidh meaitseála, sórtála, focal, uimhreacha, litreacha, patrún agus mothúchán. Breathnaíonn siad agus oibríonn siad ar an mbealach céanna gach uair, le pictiúir de thraenacha, d'ainmhithe, de dhíneasáir agus eile, nó le do ghrianghraif féin. I mBéarla nó i nGaeilge. Deartha le páistí néaréagsúla san áireamh. |  |
+| 🚂🚂 Match | 🚂🚂 Meaitseáil |  |
+| then | ansin |  |
+| 🧺 Sort | 🧺 Sórtáil |  |
+| 🏁 All done | 🏁 Críochnaithe |  |
+| Find this | Aimsigh é seo |  |
+| Yes! The train. | Sea! An traein. |  |
+| Where to start | Cá háit le tosú |  |
+| Play now | Imir anois |  |
+| Go straight to the games. No account needed. | Téigh díreach chuig na cluichí. Níl cuntas ag teastáil. |  |
+| Set up for my child | Socraigh do mo pháiste |  |
+| Four quick choices: language, nickname, favourite pictures and how it looks and sounds. | Ceithre rogha thapa: teanga, leasainm, na pictiúir is fearr leo agus an chuma agus an fhuaim atá air. |  |
+| For schools and classrooms | Do scoileanna agus do sheomraí ranga |  |
+| One shared tablet for a class, with each child's own settings. | Táibléad amháin don rang ar fad, agus a socruithe féin ag gach páiste. |  |
+| What's inside | Cad atá ann |  |
+| 16 games Matching, sorting, counting, letters, patterns, feelings and more. Each one gets a little harder or easier on its own. | 16 chluiche Meaitseáil, sórtáil, comhaireamh, litreacha, patrúin, mothúcháin agus tuilleadh. Éiríonn gach ceann rud beag níos deacra nó níos éasca leis féin. |  |
+| Sing along 23 favourite songs with a gentle tune and words that light up as it plays. | Amhráin 23 amhrán a bhfuil dúil ag páistí iontu, le fonn séimh agus focail a lasann de réir mar a sheinntear é. |  |
+| Alphabet book Pictures for every letter. Tap one to hear the word, or add your own photos. | Leabhar aibítre Pictiúir do gach litir. Tapáil ceann chun an focal a chloisteáil, nó cuir do ghrianghraif féin leis. |  |
+| Schedules and timers Picture schedules, a First/Then board, a visual timer and a token board. | Sceidil agus amadóirí Sceidil phictiúr, clár "Ar dtús/Ansin", amadóir pictiúr agus clár comharthaí. |  |
+| Talk board and stories An "I want" board with 36 core words, talk cards to print, and picture stories for new or hard things. | Clár cainte agus scéalta Clár "Ba mhaith liom" le 36 chroífhocal, cártaí cainte le priontáil, agus scéalta pictiúr faoi rudaí nua nó deacra. |  |
+| Calm by design No timers, scores or losing. A Break button is always there. Sound, motion, contrast and button size can all be changed. | Ciúin ó thús Gan amadóirí, scóir ná cailleadh. Bíonn cnaipe Sos ann i gcónaí. Is féidir an fhuaim, an ghluaiseacht, an chodarsnacht agus méid na gcnaipí a athrú. |  |
+| Every part works in English and in Irish (Gaeilge). | Oibríonn gach cuid i mBéarla agus i nGaeilge. |  |
+| For schools and classrooms | Do scoileanna agus do sheomraí ranga |  |
+| Turn on classroom mode in the Grown-ups area, under Children and device. Each child taps their own picture to start, and the tablet goes back to "Who is playing?" when they finish. Every child keeps their own settings and progress, all on that tablet. | Cuir mód seomra ranga ar siúl i gcuid na ndaoine fásta, faoi Páistí agus gléas. Tapálann gach páiste a phictiúr féin chun tosú, agus filleann an táibléad ar "Cé atá ag imirt?" nuair a chríochnaíonn siad. Coinníonn gach páiste a shocruithe agus a dhul chun cinn féin, ar fad ar an táibléad sin. |  |
+| A printable summary and a spreadsheet of sessions can be shared with parents or a therapist, and a backup file moves a child's set-up between home and school. | Is féidir achoimre le priontáil agus scarbhileog de na seisiúin a roinnt le tuismitheoirí nó le teiripeoir, agus aistríonn comhad cúltaca socruithe páiste idir an baile agus an scoil. |  |
+| More for schools, autism classes and Gaelscoileanna | Tuilleadh do scoileanna, ranganna uathachais agus Gaelscoileanna (i mBéarla) |  |
+| Open Calm Match | Oscail Calm Match |  |
+| How it adapts | Conas a athraíonn sé |  |
+| Calm Match uses simple, visible rules rather than a black box. You can read every decision in the Grown-ups area. | Úsáideann Calm Match rialacha simplí, soiléire seachas bosca dubh. Is féidir leat gach cinneadh a léamh i gcuid na ndaoine fásta. |  |
+| Inside a game: three right answers in a row adds a choice. Two misses on one turn shows a dashed outline on the right answer and takes a choice away. | Taobh istigh de chluiche: cuireann trí fhreagra cheart as a chéile rogha eile leis. Nuair a theipeann faoi dhó ar an seal céanna, taispeántar imlíne bhriste ar an bhfreagra ceart agus baintear rogha amháin. |  |
+| Skill map: 42 small skills across 16 games. New skills open as earlier ones are learned, for example Pattern A B before Pattern A A B. | Léarscáil scileanna: 42 scil bheag thar 16 chluiche. Osclaítear scileanna nua de réir mar a fhoghlaimítear na cinn roimhe, mar shampla Patrún A B roimh Phatrún A A B. |  |
+| Errorless start (optional): new skills begin with the right answer highlighted, and the help fades as your child gets them right. | Tús gan earráid (más mian leat): tosaíonn scileanna nua leis an bhfreagra ceart aibhsithe, agus imíonn an chabhair de réir mar a fhaigheann do pháiste i gceart iad. |  |
+| Session plan: each session starts with the strongest game, practises something that is ready to learn, and ends on something familiar. If a skill was hard last time, it steps back to the one before it. | Plean an tseisiúin: tosaíonn gach seisiún leis an gcluiche is láidre, cleachtann sé rud atá réidh le foghlaim, agus críochnaíonn sé le rud aithnidiúil. Má bhí scil deacair an uair dheireanach, téann sé siar go dtí an ceann roimhe. |  |
+| Parents see a skill map, a plain-language summary, a history of sessions, and the reason behind each choice the engine makes. | Feiceann tuismitheoirí léarscáil scileanna, achoimre i dteanga shimplí, stair na seisiún, agus an chúis atá le gach rogha a dhéanann an t-inneall. |  |
+| Private by default | Príobháideach i gcónaí |  |
+| Everything works without an account, and then nothing leaves the device. If you make an optional parent account, we store your email plus each child's avatar and settings. Children's names, photos and recordings stay on the device. There is no place to enter a diagnosis, and we never ask for one. Read the privacy policy. | Oibríonn gach rud gan chuntas, agus ansin ní fhágann aon rud an gléas. Má dhéanann tú cuntas tuismitheora (más mian leat), stórálaimid do sheoladh ríomhphoist agus abhatár agus socruithe gach páiste. Fanann ainmneacha, grianghraif agus taifeadtaí na bpáistí ar an ngléas. Níl áit ar bith chun diagnóis a chur isteach, agus ní iarraimid ceann choíche. Léigh an polasaí príobháideachais (i mBéarla). |  |
+| What it is not | Cad nach bhfuil ann |  |
+| Calm Match is a set of practice games. It is not a medical device, a diagnostic tool, or a replacement for therapy, teaching or professional advice. It works best with a grown-up nearby. | Is sraith cluichí cleachtaidh é Calm Match. Ní gléas leighis, uirlis diagnóise ná ionad teiripe, teagaisc ná comhairle ghairmiúil é. Is fearr a oibríonn sé le duine fásta in aice láimhe. |  |
+| Keeping it free | É a choinneáil saor in aisce |  |
+| Calm Match has no ads and no paid features. If it helps your family, you can chip in towards hosting costs. It's entirely optional. | Níl fógraí ná gnéithe le híoc ar Calm Match. Má chabhraíonn sé le do theaghlach, is féidir leat cur le costais óstála. Níl aon dualgas ort. |  |
+| Support the site | Tacaigh leis an suíomh |  |
+| Legal | Dlíthiúil |  |
+| Privacy | Príobháideachas |  |
+| Privacy for children | Príobháideachas do pháistí |  |
+| Data requests | Iarratais ar shonraí |  |
+| Cookies | Fianáin |  |
+| Terms | Téarmaí |  |
+| Accessibility | Inrochtaineacht |  |
+| Support the site | Tacaigh leis an suíomh |  |
+| Credits | Creidiúintí |  |
+| (Shown only in Irish) The Irish on this site is still being checked by a fluent speaker, so some words may change. | Tá an Ghaeilge ar an suíomh seo fós á seiceáil ag cainteoir líofa Gaeilge, mar sin d'fhéadfadh roinnt focal athrú. |  |
+
+
+## 15. My stories: starter stories and how-tos (site/js/stories.js)
+
+Short picture stories a grown-up can add for a child (going to the dentist, a fire drill) and step-by-step how-tos (washing hands). Read aloud to the child, one page at a time, in the games' language. Grown-ups can change any words.
+
+**Going to the dentist / Ag dul chuig an bhfiaclóir**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Going to the dentist (title) | Ag dul chuig an bhfiaclóir |  |
+| Sometimes I go to the dentist. The dentist helps keep my teeth healthy. | Uaireanta téim chuig an bhfiaclóir. Cabhraíonn an fiaclóir liom mo chuid fiacla a choinneáil sláintiúil. |  |
+| First I wait in the waiting room. I can bring something to hold or look at. | Ar dtús fanaim sa seomra feithimh. Is féidir liom rud éigin a thabhairt liom le coinneáil nó le féachaint air. |  |
+| The dentist asks me to sit in a big chair. The chair can move up and down. | Iarrann an fiaclóir orm suí i gcathaoir mhór. Is féidir leis an gcathaoir dul suas agus síos. |  |
+| The dentist looks at my teeth with a small mirror and a light. | Féachann an fiaclóir ar mo chuid fiacla le scáthán beag agus solas. |  |
+| I open my mouth wide. I can count slowly to ten while the dentist looks. | Osclaím mo bhéal go leathan. Is féidir liom comhaireamh go mall go dtí a deich fad is a fhéachann an fiaclóir. |  |
+| When the dentist is finished, I can go home. | Nuair a bhíonn an fiaclóir críochnaithe, is féidir liom dul abhaile. |  |
+
+**Getting a haircut / Bearradh gruaige**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Getting a haircut (title) | Bearradh gruaige |  |
+| Sometimes my hair gets long. Then I get a haircut. | Uaireanta fásann mo chuid gruaige fada. Ansin faighim bearradh gruaige. |  |
+| The hairdresser puts a cape around me. It keeps hair off my clothes. | Cuireann an gruagaire clóca timpeall orm. Coinníonn sé an ghruaig de mo chuid éadaí. |  |
+| The scissors make a snipping sound. Clippers can buzz. That is OK. | Déanann an siosúr fuaim bheag. Is féidir leis na bearrthóirí dordán a dhéanamh. Tá sé sin ceart go leor. |  |
+| Little hairs can tickle. I can ask for a break. | Is féidir le ribí beaga gruaige cigilt a dhéanamh. Is féidir liom sos a iarraidh. |  |
+| I can look at something I like while I wait. | Is féidir liom féachaint ar rud éigin is maith liom fad is a fhanaim. |  |
+| When it is finished, my hair is short and tidy. | Nuair a bhíonn sé críochnaithe, bíonn mo chuid gruaige gearr agus néata. |  |
+
+**My new school / Mo scoil nua**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| My new school (title) | Mo scoil nua |  |
+| Soon I am going to a new school. | Go luath beidh mé ag dul chuig scoil nua. |  |
+| My teacher's name is ______. My teacher is there to help me. | ______ is ainm do mo mhúinteoir. Tá mo mhúinteoir ann le cabhrú liom. |  |
+| My classroom has tables, chairs and lots of things to learn with. | Tá boird, cathaoireacha agus a lán rudaí le foghlaim leo i mo sheomra ranga. |  |
+| Sometimes we line up to go outside or to have lunch. | Uaireanta seasaimid i líne le dul amach nó le lón a ithe. |  |
+| I bring my lunch box. I eat my lunch at school. | Tugaim mo bhosca lóin liom. Ithim mo lón ar scoil. |  |
+| If I need help, I can ask my teacher. | Má bhíonn cabhair uaim, is féidir liom ceist a chur ar mo mhúinteoir. |  |
+| At the end of the day, someone I know brings me home. | Ag deireadh an lae, tugann duine a bhfuil aithne agam air abhaile mé. |  |
+
+**Fire drill / Druil dóiteáin**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Fire drill (title) | Druil dóiteáin |  |
+| Sometimes at school there is a fire drill. A fire drill is practice. | Uaireanta bíonn druil dóiteáin ar scoil. Is cleachtadh é druil dóiteáin. |  |
+| The alarm is very loud. I can cover my ears. | Tá an t-aláram an-ard. Is féidir liom mo chluasa a chlúdach. |  |
+| We line up and walk outside with the teacher. | Seasaimid i líne agus siúlaimid amach leis an múinteoir. |  |
+| We wait outside together until the teacher says we can go back in. | Fanaimid amuigh le chéile go dtí go ndeir an múinteoir gur féidir linn dul ar ais isteach. |  |
+| Practising helps everyone know what to do. | Cabhraíonn cleachtadh le gach duine fios a bheith acu cad atá le déanamh. |  |
+
+**Waiting / Ag fanacht**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Waiting (title) | Ag fanacht |  |
+| Sometimes I have to wait. | Uaireanta caithfidh mé fanacht. |  |
+| Waiting can feel long. | Is féidir le fanacht a bheith fada. |  |
+| While I wait, I can sit, look at a book or squeeze my hands. | Fad is a fhanaim, is féidir liom suí, féachaint ar leabhar nó mo lámha a fháscadh. |  |
+| I can take slow breaths, in and out. | Is féidir liom análú go mall, isteach agus amach. |  |
+| When waiting is finished, it is my turn. | Nuair a bhíonn an fanacht thart, is é mo sheal é. |  |
+
+**Sharing and taking turns / Ag roinnt agus ag glacadh sealanna**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Sharing and taking turns (title) | Ag roinnt agus ag glacadh sealanna |  |
+| Sometimes I share toys with other children. | Uaireanta roinnim bréagáin le páistí eile. |  |
+| When we share, we can play together. | Nuair a roinnimid, is féidir linn súgradh le chéile. |  |
+| I can ask: can I have a turn when you are finished? | Is féidir liom a fhiafraí: an féidir liom seal a fháil nuair a bheidh tú críochnaithe? |  |
+| Waiting for my turn is OK. My turn will come. | Tá sé ceart go leor fanacht le mo sheal. Tiocfaidh mo sheal. |  |
+| Sharing can make other people feel happy. | Cuireann roinnt áthas ar dhaoine eile. |  |
+
+**A new baby / Leanbh nua**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| A new baby (title) | Leanbh nua |  |
+| Our family is going to have a new baby. | Tá leanbh nua ag teacht chuig ár dteaghlach. |  |
+| Babies cry. Crying is how babies tell us what they need. | Caoineann leanaí. Is mar sin a insíonn leanaí dúinn cad a theastaíonn uathu. |  |
+| Sometimes the house needs to be quiet while the baby sleeps. | Uaireanta caithfidh an teach a bheith ciúin fad is a chodlaíonn an leanbh. |  |
+| Mum and Dad still love me. | Tá grá ag Mam agus Daid dom fós. |  |
+| I can help, like singing a song to the baby. | Is féidir liom cabhrú, mar shampla amhrán a chanadh don leanbh. |  |
+
+**Going on a plane / Ag dul ar eitleán**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Going on a plane (title) | Ag dul ar eitleán |  |
+| We are going on a plane. | Táimid ag dul ar eitleán. |  |
+| We bring our bags to the airport. | Tugaimid ár málaí chuig an aerfort. |  |
+| At the airport we wait in lines. There can be lots of people. | Ag an aerfort fanaimid i línte. Is féidir go mbeidh a lán daoine ann. |  |
+| On the plane, I sit in my seat and wear a seat belt. | Ar an eitleán, suím i mo shuíochán agus caithim crios sábhála. |  |
+| The plane is loud when it goes up. My ears might feel funny. I can swallow or chew. | Bíonn an t-eitleán glórach nuair a théann sé suas. B'fhéidir go mbraithfidh mo chluasa aisteach. Is féidir liom slogadh nó cogaint. |  |
+| When the plane lands, we get off. | Nuair a thuirlingíonn an t-eitleán, téimid amach. |  |
+
+**Washing hands / Lámha a ní**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Washing hands (title) | Lámha a ní |  |
+| Turn on the tap. | Cas air an sconna. |  |
+| Put soap on your hands. | Cuir gallúnach ar do lámha. |  |
+| Rub your hands together: the fronts, the backs and between your fingers. | Cuimil do lámha le chéile: an tosach, an cúl agus idir do mhéara. |  |
+| Rinse off the soap with water. | Sruthlaigh an ghallúnach le huisce. |  |
+| Dry your hands with the towel. | Triomaigh do lámha leis an tuáille. |  |
+| All clean! | Glan ar fad! |  |
+
+**Brushing teeth / Fiacla a scuabadh**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Brushing teeth (title) | Fiacla a scuabadh |  |
+| Put a little toothpaste on your brush. | Cuir beagán taos fiacla ar do scuab. |  |
+| Brush your top teeth. | Scuab do chuid fiacla thuas. |  |
+| Brush your bottom teeth. | Scuab do chuid fiacla thíos. |  |
+| Brush the fronts and the backs. | Scuab an tosach agus an cúl. |  |
+| Spit the toothpaste into the sink. | Caith amach an taos fiacla sa doirteal. |  |
+| Rinse your toothbrush under the tap. | Sruthlaigh do scuab fiacla faoin sconna. |  |
+| All done. Clean teeth! | Críochnaithe. Fiacla glana! |  |
+
+**Getting dressed / Ag cur éadaí orm**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Getting dressed (title) | Ag cur éadaí orm |  |
+| Put on your pants. | Cuir ort do chuid fo-éadaí. |  |
+| Put on your T-shirt. | Cuir ort do T-léine. |  |
+| Put on your trousers. | Cuir ort do bhríste. |  |
+| Put on your socks. | Cuir ort do stocaí. |  |
+| Put on your shoes. | Cuir ort do bhróga. |  |
+| I'm dressed! | Tá mo chuid éadaí orm! |  |
+
+**Using the toilet / An leithreas a úsáid**
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| Using the toilet (title) | An leithreas a úsáid |  |
+| Go to the toilet. | Téigh go dtí an leithreas. |  |
+| Pull down your trousers and pants. | Tarraing síos do bhríste agus do chuid fo-éadaí. |  |
+| Sit on the toilet. | Suigh ar an leithreas. |  |
+| Wipe with toilet paper. | Glan tú féin le páipéar leithris. |  |
+| Flush the toilet. | Sruthlaigh an leithreas. |  |
+| Wash your hands. | Nigh do lámha. |  |
+
+
+## 16. Lines we're least sure of
+
+Written by a non-fluent reviewer, so these may be fine. Each says in brackets why it was flagged. The same lines also appear in their own sections above.
+
+| English | Irish | OK? / correction |
+|---|---|---|
+| {n} games, then all done (the Irish says "Games today: {n}", not "then all done". Is that OK?) | Cluichí inniu: {n} |  |
+| First {list}. Then we're all done. (the Irish starts "Today:" rather than "First". Is that OK?) | Inniu: {list}. Ansin, críochnaithe. |  |
+| Something new is open: {skill} (the Irish leaves out the skill's name) | Rud nua le triail! |  |
+| Stop for now ("Stop" may be English; is "Stad anois" better?) | Stop anois |  |
+| That was the last game. ("B'shin" or the standard "B'in"?) | B'shin an cluiche deireanach. |  |
+| Time for: {reward} (is "Am do" natural, or "Am le haghaidh"?) | Am do: {reward} |  |
+| Yes! That's the {name}. (see question 3) | Maith thú! {name}. |  |
+| Home page: One tablet for the whole class, and each child keeps their own settings. ("a socruithe" after "gach páiste": should it be "a shocruithe"?) | Táibléad amháin don rang ar fad, agus a socruithe féin ag gach páiste. |  |
+| Home page: Set up for my child (is "Socraigh do mo pháiste" natural for a button?) | Socraigh do mo pháiste |  |
+| Home page: 16 gentle games (number before a noun: "16 chluiche shéimhe"; see section 12) | 16 chluiche shéimhe le haghaidh meaitseála, sórtála, focal, uimhreacha, litreacha, patrún agus mothúchán. |  |
+| Home page: ...in the grown-ups' area, under Children and device. ("faoi Páistí agus gléas": should the menu name be lenited, "faoi Pháistí"?) | Cuir mód seomra ranga ar siúl i gcuid na ndaoine fásta, faoi Páistí agus gléas. |  |
+| Washing hands: All clean! (is "Glan ar fad!" natural for a child?) | Glan ar fad! |  |
+| Grown-ups: Starter stories are in English. Change any words, including into Irish, and swap in names and your own photos. (out of date: the starter stories now have Irish too, so the English and Irish will both change) | Tá na scéalta tosaigh i mBéarla. Athraigh focal ar bith, go Gaeilge freisin, agus cuir ainmneacha agus do ghrianghraif féin isteach. |  |
+
+
+## 17. Your corrections from 17 November (not applied yet)
+
+You sent these on 17 November. The review page's storage was lost on 22 November, so they are copied here by hand so nothing is forgotten. None is on the site yet: we're waiting on the questions in section 13 (9 to 16). Please tick each one you still want, or write a change. Our copy stopped after the Alphabet book, so if you also sent corrections to song lyrics, please add them again in the Sing along sheet.
+
+| English | Your correction | Still want it? / change |
+|---|---|---|
+| Today, {name} — on the site now: Inniu, {name} | Inniú, {name} |  |
+| {n} games, then all done — on the site now: Cluichí inniu: {n} | Cluichí inniú: {n} |  |
+| You can tap Break any time. — on the site now: Is féidir leat Sos a bhrú am ar bith. | Is féidir lead Sos a thógaint am ar bith. |  |
+| First {list}. Then we're all done. — on the site now: Inniu: {list}. Ansin, críochnaithe. | Inniú: {list}. Ansin, críochnaithe |  |
+| 🚗 car (picture name) — on the site now: carr | cairt |  |
+| ⭐ star (picture name, in two themes) — on the site now: réalta | réalt |  |
+| 🧥 coat (picture name) — on the site now: cóta | casóidh |  |
+| 🍦⬇️ The ice cream fell on the ground. — on the site now: Thit an t-uachtar reoite ar an talamh. | Thit an uachtar reoite ar an dtalamh. |  |
+| Alphabet book, C — on the site now: cat, carr, cáis, capall, cupán | cat, cairt, cáis, capall, cupán |  |
+| Alphabet book: ends with {l} — on the site now: (no Irish yet) | a chríochnaíonn lé {l} |  |
+| Alphabet book: {w}. {w} ends with {l}. — on the site now: {w}. | {w}. {w} a chríochnaíonn lé {l}. |  |
+
+_1365 items in this sheet._
