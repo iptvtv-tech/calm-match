@@ -166,7 +166,7 @@ const gaSrc = read("js/grown-ga.js");
 const GAdict = literal(gaSrc, "var GA = {");
 table(count(Object.keys(GAdict).map((k) => [k, GAdict[k], ""])));
 out.push("Patterns with a number in them:", "");
-table(count(array(gaSrc, "var PATTERNS = [").split("\n").map((l) => l.trim()).filter((l) => l.startsWith("[/")).map((l) => { const m = l.match(/^\[\/(.*)\/,\s*"(.*)"\]/); return m ? [m[1].replace(/\\d\+/g, "{n}").replace(/[\^$()]/g, "").replace(/\\\?/g, "?"), m[2].replace(/\$\d/g, "{n}"), ""] : null; }).filter(Boolean)));
+table(count(array(gaSrc, "var PATTERNS = [").split("\n").map((l) => l.trim()).filter((l) => l.startsWith("[/")).map((l) => { const m = l.match(/^\[\/(.*)\/,\s*"(.*)"\]/); return m ? [m[1].replace(/\(\.\+\)/g, "{x}").replace(/child\(\?:ren\)\?/g, "children").replace(/\\\./g, ".").replace(/\\d\+/g, "{n}").replace(/[\^$()]/g, "").replace(/\\\?/g, "?"), m[2].replace(/\$\d/g, m[1].indexOf("(.+)") >= 0 ? "{x}" : "{n}"), ""] : null; }).filter(Boolean)));
 out.push("Child mode header on the Sing along and Alphabet pages (site/js/childbar.js):", "");
 table(count([["Home", "Abhaile", ""]]));
 

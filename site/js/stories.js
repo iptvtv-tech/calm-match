@@ -235,7 +235,7 @@
         box.innerHTML =
           '<div><h3>Stories and how-tos</h3><p class="note">Short picture stories read aloud, for things that are new or hard (the dentist, a new school), and step-by-step how-tos (washing hands). Your child finds them under "My stories" on the start screen, and any story or how-to can be added to a schedule step. Everything stays on this device.</p>' +
           (all.length ? '<ul class="st-list">' + all.map(item).join("") + "</ul>" : '<p class="note">No stories yet. Start from one below.</p>') + "</div>" +
-          '<div><h3>Start a story</h3><p class="note">Starter stories are in English. Change any words, including into Irish, and swap in names and your own photos.</p><div class="chips" id="tplStory"></div></div>' +
+          '<div><h3>Start a story</h3><p class="note">Starter stories are in English and Irish. Change any words, and swap in names and your own photos.</p><div class="chips" id="tplStory"></div></div>' +
           '<div><h3>Start a how-to</h3><div class="chips" id="tplHow"></div></div>' +
           '<div class="row start"><button class="small-btn" type="button" id="blankStory">Blank story</button><button class="small-btn" type="button" id="blankHow">Blank how-to</button></div>' +
           '<p class="note" id="stMsg" aria-live="polite"></p>';

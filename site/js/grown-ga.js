@@ -7,6 +7,32 @@
   "use strict";
   var CM = window.CM;
   var GA = {
+// Messages that appear after a tap (added 12 Dec 2026). Draft Irish, to be checked with the rest.
+"An Irish voice was found on this device, so read-aloud works in Irish.": "Aimsíodh guth Gaeilge ar an ngléas seo, mar sin oibríonn an léamh os ard i nGaeilge.",
+"No Irish voice was found on this device, so read-aloud stays silent in Gaeilge rather than mispronounce words. Everything else is in Irish.": "Níor aimsíodh guth Gaeilge ar an ngléas seo, mar sin ní léitear aon rud os ard i nGaeilge, ionas nach bhfuaimneofar focail go mícheart. Tá gach rud eile i nGaeilge.",
+"Songs start in Irish, because the games are set to Irish for this child. You can switch to English on the song page.": "Tosaíonn na hamhráin i nGaeilge, mar tá na cluichí socraithe go Gaeilge don pháiste seo. Is féidir leat aistriú go Béarla ar leathanach an amhráin.",
+"A game session is running. Finish it, or the board and timer will replace it.": "Tá seisiún cluiche ar siúl. Críochnaigh é, nó cuirfidh an clár agus an t-amadóir ina áit.",
+"Chosen! That's how it will feel in the games.": "Roghnaithe! Sin mar a bheidh sé sna cluichí.",
+"Copied. Paste into a spreadsheet or an email.": "Cóipeáilte. Greamaigh isteach i scarbhileog nó i ríomhphost é.",
+"Downloaded. Opens in Excel, Google Sheets or Numbers.": "Íoslódáilte. Osclaíonn sé in Excel, Google Sheets nó Numbers.",
+"Finish or leave the current session before switching.": "Críochnaigh nó fág an seisiún atá ar siúl sula n-athraíonn tú.",
+"Finish or leave the current session first.": "Críochnaigh nó fág an seisiún atá ar siúl ar dtús.",
+"Making the file…": "Ag déanamh an chomhaid…",
+"Opening…": "Á oscailt…",
+"Saving…": "Á shábháil…",
+"Saved.": "Sábháilte.",
+"Saved. Keep it somewhere private.": "Sábháilte. Coinnigh é in áit phríobháideach.",
+"Saved. Open it on the other device with \"Open a backup file\".": "Sábháilte. Oscail é ar an ngléas eile le \"Oscail comhad cúltaca\".",
+"Select all and copy from the box.": "Roghnaigh gach rud sa bhosca agus cóipeáil é.",
+"That schedule has no steps yet.": "Níl aon chéim sa sceideal sin fós.",
+"Type a nickname first.": "Clóscríobh leasainm ar dtús.",
+"Type the words first.": "Clóscríobh na focail ar dtús.",
+"Saving the video…": "Ag sábháil an fhíseáin…",
+"Video saved on this device.": "Sábháladh an físeán ar an ngléas seo.",
+"Tap again to delete": "Tapáil arís lena scriosadh",
+"This device is out of space.": "Níl spás fágtha ar an ngléas seo.",
+"This device is out of space. Remove some photos, recordings or videos first.": "Níl spás fágtha ar an ngléas seo. Bain roinnt grianghraf, taifeadtaí nó físeán ar dtús.",
+"Couldn't save on this device.": "Níorbh fhéidir é a shábháil ar an ngléas seo.",
 // What's new note (Children pane). Draft Irish, to be checked with the rest.
 "What's new — November 2026": "Cad atá nua — Samhain 2026",
 "Talk cards.": "Cártaí cainte.",
@@ -205,7 +231,7 @@
 "Extra pages of pictures your child can switch between. Each page always keeps the same order. Untick any your child doesn't need yet: fewer pages can be easier to start with.": "Leathanaigh bhreise pictiúr ar féidir le do pháiste aistriú eatarthu. Fanann an t-ord céanna ar gach leathanach i gcónaí. Bain an tic de cheann ar bith nach bhfuil de dhíth ar do pháiste fós: bíonn níos lú leathanach níos éasca ar dtús.",
 "Stories and how-tos": "Scéalta agus treoracha",
 "Short picture stories read aloud, for things that are new or hard (the dentist, a new school), and step-by-step how-tos (washing hands). Your child finds them under \"My stories\" on the start screen, and any story or how-to can be added to a schedule step. Everything stays on this device.": "Scéalta gearra pictiúr a léitear os ard, do rudaí atá nua nó deacair (an fiaclóir, scoil nua), agus treoracha céim ar chéim (lámha a ní). Aimsíonn do pháiste iad faoi \"Mo scéalta\" ar an scáileán tosaigh, agus is féidir aon scéal nó treoir a chur le céim sceidil. Fanann gach rud ar an ngléas seo.",
-"Starter stories are in English. Change any words, including into Irish, and swap in names and your own photos.": "Tá na scéalta tosaigh i mBéarla. Athraigh focal ar bith, go Gaeilge freisin, agus cuir ainmneacha agus do ghrianghraif féin isteach.",
+"Starter stories are in English and Irish. Change any words, and swap in names and your own photos.": "Tá na scéalta tosaigh i mBéarla agus i nGaeilge. Athraigh focal ar bith, agus cuir ainmneacha agus do ghrianghraif féin isteach.",
 "No stories yet. Start from one below.": "Níl aon scéal fós. Tosaigh ó cheann thíos.",
 "Start a story": "Tosaigh scéal",
 "Start a how-to": "Tosaigh treoir",
@@ -378,11 +404,16 @@
   var PATTERNS = [
     [/^What is (\d+) plus (\d+)\?$/, "Cé mhéad é $1 móide $2?"],
     [/^Grown-ups: hold$/, "Daoine fásta: coinnigh"],
+    [/^Added (.+)\. Settings copied from the previous player\.$/, "Cuireadh $1 leis. Cóipeáladh na socruithe ón imreoir roimhe seo."],
+    [/^Saved a photo for (.+)\.$/, "Sábháladh grianghraf do: $1."],
+    [/^Done: (\d+) child(?:ren)?\. Reloading…$/, "Déanta. Páistí: $1. Á athlódáil…"],
     [/^My day \((\d+)\)$/, "Mo lá ($1)"],
     [/^(\d+) min$/, "$1 nóim"],
     [/^Cards: (\d+) · Sheets: (\d+)$/, "Cártaí: $1 · Leathanaigh: $2"],
     [/^Cards: (\d+) · Strips: (\d+) · Sheets: (\d+)$/, "Cártaí: $1 · Stiallacha: $2 · Leathanaigh: $3"]
   ];
+  // The no-voice note (speech.js) is also shown in Grown-ups; its Irish is checked with section 6 of the sheet.
+  if (CM.speech && CM.speech.help && CM.speech.help.en && !GA[CM.speech.help.en]) GA[CM.speech.help.en] = CM.speech.help.ga;
   var ATTRS = ["aria-label", "placeholder", "title"];
   function tr(s) {
     if (Object.prototype.hasOwnProperty.call(GA, s)) return GA[s];
