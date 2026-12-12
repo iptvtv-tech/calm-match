@@ -175,7 +175,7 @@ def cut_by_timing(audio, dur, n_lead, n_body):
 # Sounds that are hissy or have a burst of their own at the end of a word (fox, cat, fish). After any other
 # final sound (door, moon, lemon, yellow) a bright hiss at the end of the cut is the breath into the carrier's
 # "Two", not part of the word, and it reads as a plural "s" (owner's listening check, 26 Oct 2026).
-NOISY_ENDINGS = set("ptkbdgszfvhθðʃʒʧʤ")
+NOISY_ENDINGS = set("ptkbdgɡszfvhθðʃʒʧʤ")  # ɡ: espeak writes g as U+0261
 
 def trim_hiss(audio, body):
     """Cut the breath before "Two" off the end of a clip whose word ends in a vowel, nasal, liquid or glide.
